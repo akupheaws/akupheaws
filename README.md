@@ -199,10 +199,24 @@ My philosophy is simple: secure by design, automate by default, engineer for res
 
 <div align="center">
 
-![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![AWS Certified DevOps Engineer](https://img.shields.io/badge/AWS%20Certified-DevOps%20Engineer-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![CKA in progress](https://img.shields.io/badge/CKA-In%20Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS Certified Solutions Architect Professional](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect%20Professional-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified DevOps Engineer Professional](https://img.shields.io/badge/AWS%20Certified-DevOps%20Engineer%20Professional-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified Security Specialty](https://img.shields.io/badge/AWS%20Certified-Security%20Specialty-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified Solutions Architect Associate](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified SysOps Administrator](https://img.shields.io/badge/AWS%20Certified-SysOps%20Administrator-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+![Microsoft Certified Azure Solutions Architect Expert](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Solutions%20Architect%20Expert-0078D4?style=for-the-badge)
+![Microsoft Certified Azure DevOps Engineer Expert](https://img.shields.io/badge/Microsoft%20Certified-Azure%20DevOps%20Engineer%20Expert-0078D4?style=for-the-badge)
+![Microsoft Certified Azure Administrator Associate](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Administrator%20Associate-0078D4?style=for-the-badge)
+
+![HashiCorp Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Google Cybersecurity Certificate](https://img.shields.io/badge/Google-Cybersecurity%20Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Kubernetes CKA In Progress](https://img.shields.io/badge/Kubernetes-CKA%20In%20Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+![AI Generative AI for Large Language Models](https://img.shields.io/badge/AI-Generative%20AI%20for%20Large%20Language%20Models-0A7F91?style=for-the-badge)
+![AI Agentic AI](https://img.shields.io/badge/AI-Agentic%20AI-0A7F91?style=for-the-badge)
+![AI Generative AI for Everyone](https://img.shields.io/badge/AI-Generative%20AI%20for%20Everyone-0A7F91?style=for-the-badge)
 
 </div>
 
