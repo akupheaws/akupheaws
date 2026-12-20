@@ -1,0 +1,22 @@
+[
+  {"repo": "Enterprise-Cloud-Security-Governance-with-Policy-as-Code", "text": "Stops non-compliant AWS changes in the pipeline, then keeps watching the account after deployment.", "language": "HCL"},
+  {"repo": "aws-enterprise-security-guardrails-and-auto-remediation", "text": "Protects audit controls across three AWS accounts, spots configuration drift and repairs public S3 access automatically.", "language": "HCL"},
+  {"repo": "gcp-cloud-threat-detection-and-incident-response", "text": "Turns Google Cloud audit logs into investigation cases when someone grants Owner, creates a key or opens a bucket.", "language": "Python"},
+  {"repo": "Kubernetes-CICD-Pipeline-Using-Jenkins-DevOps-Project", "text": "Jenkins pipeline that tests, scans and builds a Java app, then triggers its Kubernetes deployment.", "language": "HTML"},
+  {"repo": "Multi-Region-Disaster-Recovery-on-AWS", "text": "A Black Friday store that fails over from Virginia to Oregon, with game days that measure which orders survive.", "language": "JavaScript"},
+  {"repo": "risk-based-container-vulnerability-management", "text": "Ranks which image to patch first, using Inspector findings, real usage and CISA's list of exploited flaws.", "language": "Python"},
+  {"repo": "End-to-End-DevSecOps-on-AWS", "text": "Scans the code, the Terraform, the image and the running app, then promotes the same image from staging to production.", "language": "Python"},
+  {"repo": "azure-zero-trust-identity-and-entitlement-management", "text": "Finds who can reach subscription Owner, shows which assignment explains it, and pilots just-in-time access with Entra PIM.", "language": "Python"},
+  {"repo": "multi-cloud-network-security-policy-as-code", "text": "Checks Terraform plans for AWS, Azure and Google Cloud, and blocks admin ports opened outside the approved network.", "language": "Python"},
+  {"repo": "juice-shop-DevSecOps", "text": "Scans a deliberately vulnerable app for secrets, unsafe code and old libraries, and tracks every finding.", "language": "TypeScript"},
+  {"repo": "infra-automation-eks", "text": "Creates or removes a complete EKS cluster from two GitHub workflows that preview by default.", "language": "HCL"},
+  {"repo": "azure-multi-region-disaster-recovery", "text": "Separates API recovery, regional failover and database recovery so each one can be tested alone.", "language": "HCL"},
+  {"repo": "Complete-CI-CD-for-a-3-Tier-App-on-Azure-AKS-Using-GitHub-Actions-Argo-CD-Terraform", "text": "Builds a React and Spring Boot app, updates its Helm chart and lets Argo CD roll it out to AKS.", "language": "Java"},
+  {"repo": "Building-and-Deploying-an-AI-Powered-Threat-Detection-System-on-AWS", "text": "Trains an XGBoost model on network traffic and serves live predictions from a SageMaker endpoint.", "language": "Python"},
+  {"repo": "azure-three-tier-devops-project", "text": "A working trip planner built from reusable Terraform modules, with separate pipelines for platform and app.", "language": "JavaScript"},
+  {"repo": "Cloud-Native-Social-App-Deployment-on-AWS-ECS-with-Terraform-and-GitHub-Actions", "text": "Provisions Amazon ECS, builds the container and ships a social app from one GitHub workflow.", "language": "HCL"},
+  {"repo": "OpenID-Connect", "text": "Replaces stored AWS keys with short-lived credentials, then deploys private EC2 instances with Terraform.", "language": "HCL"},
+  {"repo": "IAM-Key-Rotation-Storage-and-Deletion-Pipeline-using-GitHub-Actions-and-Terraform", "text": "Rotates IAM keys on a weekly schedule, stores the new ones safely and deletes the old ones.", "language": "HCL"},
+  {"repo": "Production-Grade-Complete-CICD-Pipeline-With-Jenkins", "text": "Tests, quality gate and artifact storage, then dev, staging and an approval before production.", "language": "Shell"},
+  {"repo": "Complete-Kubernetes-DevOps-Project-using-GitHub-Actions-and-ArgoCD", "text": "Tests, lints and packages a Go app, then Git becomes the source of truth for every release.", "language": "HTML"}
+]

@@ -44,23 +44,19 @@
 
 ## 🚀 About Me
 
-<img align="right" alt="DevOps Animation" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="400" />
+<img align="right" alt="Animation of an engineer working at two monitors" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="360" />
 
-🔧 **DevOps Engineer** with expertise in cloud infrastructure, automation, and continuous delivery  
-🛡️ **DevSecOps Engineer** driving shift-left security, policy-as-code, and secure SDLC  
-🧰 **Azure DevOps** (Pipelines, Repos, Boards, Artifacts) for CI/CD and release management  
-🧭 **Site Reliability Engineering (SRE)** with SLO/SLI design, error budgets, and incident management
+I’m a **Cloud Security, DevOps, DevSecOps, and Site Reliability Engineer** with **10 years of experience in technology**, including over 8 years in cloud engineering and DevOps. I specialize in designing, securing, automating, and operating scalable, resilient enterprise infrastructure across **Amazon Web Services, Microsoft Azure, and Google Cloud**.
 
-🌩️ **AWS Certified** professional specializing in scalable cloud architectures
+Throughout my career, I’ve led engineering initiatives at organizations such as **Sentara Health, Morgan Stanley, and Deloitte**, helping teams modernize cloud infrastructure, strengthen security, accelerate software delivery, reduce operational risk, and improve system reliability.
 
-🛠️ **Infrastructure as Code** advocate using Terraform, CloudFormation, and Ansible
+What sets me apart is my ability to understand **the entire technology lifecycle** — from architecture and infrastructure provisioning to security, deployment, observability, and disaster recovery. I approach security as a foundational engineering principle, automation as a standard, and reliability as a responsibility.
 
-📊 **Monitoring & Observability** expert with Prometheus, Grafana, and ELK stack
-
-🔐 **Security-First** approach with DevSecOps practices and compliance automation
+I thrive on solving complex technical challenges, taking ownership of critical systems, and translating business requirements into practical, secure, and sustainable engineering solutions. I believe great engineering is not just about building systems that work, but building systems that **scale, withstand failure, and continuously improve**.
 
 <br clear="right"/>
 
+> My philosophy is simple: **secure by design, automate by default, engineer for resilience, and deliver with purpose.**
 
 ## 💼 Core Competencies
 
@@ -69,43 +65,78 @@
 <td valign="top" width="50%">
 
 ### 🌩️ Cloud & Infrastructure
-- **AWS Services**: EC2, Lambda, ECS, EKS, RDS, S3, CloudFront
-- **Infrastructure as Code**: Terraform, CloudFormation, Pulumi
-- **Container Orchestration**: Kubernetes, Docker Swarm, ECS
-- **Service Mesh**: Istio, Linkerd, AWS App Mesh
-- **Networking**: VPC, Load Balancers, Route53, CloudFlare
+
+**Cloud platforms**<br>
+`AWS` `Azure` `Google Cloud`
+
+**Infrastructure as code**<br>
+`Terraform` `CloudFormation` `Pulumi`
+
+**Containers**<br>
+`Kubernetes` `EKS` `ECS` `Docker Swarm` `Helm`
+
+**Serverless**<br>
+`Lambda` `API Gateway` `Step Functions`
+
+**Networking and service mesh**<br>
+`VPC` `Route 53` `Cloudflare` `Istio` `Linkerd`
 
 </td>
 <td valign="top" width="50%">
 
-### 🔧 DevOps & Automation
-- **CI/CD**: Jenkins, GitLab CI, GitHub Actions, AWS CodePipeline
-- **Configuration Management**: Ansible, Chef, Puppet
-- **Version Control**: Git, GitLab, GitHub, Bitbucket
-- **Scripting**: Python, Bash, PowerShell, Go
-- **Package Management**: Helm, npm, pip, Docker Registry
+### 🔐 Security & Compliance
+
+**Identity and secrets**<br>
+`AWS IAM` `RBAC` `OIDC` `HashiCorp Vault`
+
+**Policy as code**<br>
+`OPA` `Checkov`
+
+**Scanning**<br>
+`SonarQube` `Trivy` `Semgrep` `OWASP ZAP`
+
+**Detection**<br>
+`AWS Security Hub` `SIEM`
+
+**Compliance**<br>
+`SOC 2` `HIPAA` `PCI DSS`
 
 </td>
 </tr>
+<tr></tr>
 <tr>
 <td valign="top" width="50%">
 
-### 📊 Monitoring & Security
-- **Monitoring**: Prometheus, Grafana, DataDog, New Relic
-- **Logging**: ELK Stack, Fluentd, CloudWatch, Splunk
-- **Security**: HashiCorp Vault, AWS IAM, RBAC, SIEM
-- **Compliance**: SOC2, HIPAA, PCI-DSS automation
-- **Scanning**: SonarQube, Trivy, OWASP ZAP
+### 🔧 CI/CD & Automation
+
+**Pipelines**<br>
+`GitHub Actions` `Jenkins` `GitLab CI` `Azure DevOps` `CodePipeline`
+
+**GitOps**<br>
+`Argo CD` `Flux` `Jenkins X`
+
+**Configuration**<br>
+`Ansible` `Chef` `Puppet`
+
+**Scripting**<br>
+`Python` `Bash` `PowerShell` `Go`
 
 </td>
 <td valign="top" width="50%">
 
-### 🚀 Modern Practices
-- **GitOps**: ArgoCD, Flux, Jenkins X
-- **Service Mesh**: Istio, Linkerd, Consul
-- **Serverless**: Lambda, API Gateway, Step Functions
-- **Cost Optimization**: AWS Cost Explorer, Reserved Instances
-- **Disaster Recovery**: Multi-region, Backup strategies
+### 📊 Reliability & Operations
+
+**Monitoring**<br>
+`Prometheus` `Grafana` `Datadog` `New Relic`
+
+**Logging**<br>
+`ELK Stack` `Fluentd` `CloudWatch` `Splunk`
+
+**Disaster recovery**<br>
+`Multi-region failover` `Automated backups`
+
+**Cost**<br>
+`AWS Cost Explorer` `Reserved Instances`
 
 </td>
 </tr>
@@ -172,7 +203,7 @@
 
 ![AWS Certified Solutions Architect](https://img.shields.io/badge/AWS%20Certified-Solutions%20Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![AWS Certified DevOps Engineer](https://img.shields.io/badge/AWS%20Certified-DevOps%20Engineer-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Kubernetes Certified](https://img.shields.io/badge/CKAD-Kubernetes%20Developer-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![CKA in progress](https://img.shields.io/badge/CKA-In%20Progress-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 
 </div>
@@ -214,31 +245,41 @@ Code Review        ██████░░░░░░░░░░░░░░ 
 </tr>
 </table>
 
+<!-- PROJECTS:START -->
 ## 📌 Featured Projects
 
-| Project | What it delivers | Tech | Links |
-|---|---|---|---|
-| **Auto-Scaling Web App with CI/CD** | HA EC2 web app with one-click deployments and infra automation. | AWS (VPC, EC2, ALB/ASG), Terraform, Ansible, CodePipeline/Build/Deploy | [Guide] |
-| **Secure IAM Key Rotation, Storage & Deletion** | Fully automated 30-day key rotation, Secrets Manager updates, audit trail, and notifications. | Lambda, EventBridge, IAM, Secrets Manager, DynamoDB, SNS | [Guide] · [Repo] |
-| **Serverless CSV Data Pipeline** | End-to-end ingestion → transform → visualize pipeline with interactive dashboards. | S3, Lambda, Glue, (Athena optional), QuickSight | [Guide] |
-| **Two-Tier Web App on AWS (EC2 + RDS + ALB)** | Production-ready To-Do app with DNS, TLS, WAF, and scalable app/database tiers. | EC2, RDS, ALB, Route 53, ACM, CloudFront, Terraform | [Guide] · [Repo] |
-
-<!-- Link refs -->
-[Guide]: https://medium.com/%40akupheaws/auto-scaling-web-application-with-ci-cd-pipeline-on-aws-dd8a9fbb6f21
-[Repo]: https://github.com/akupheaws/Secure-IAM-Key-Rotation-Storage-and-Deletion-Pipeline
-[Guide]: https://medium.com/%40akupheaws/data-pipeline-for-processing-csv-files-using-s3-lambda-glue-and-quicksight-35b77d5e7d26
-[Guide]: https://medium.com/%40akupheaws/two-tier-web-app-deployment-on-aws-using-ec2-route-53-rds-and-alb-2bcb0498d844
-[Repo]: https://github.com/akupheaws/2-tier-to-do-list-web-application
-
+<p align="center">
+<a href="https://github.com/akupheaws/Enterprise-Cloud-Security-Governance-with-Policy-as-Code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/enterprise-cloud-security-governance-with-policy-as-code-dark.svg"><img src="assets/cards/enterprise-cloud-security-governance-with-policy-as-code-light.svg" width="415" alt="Enterprise-Cloud-Security-Governance-with-Policy-as-Code. Stops non-compliant AWS changes in the pipeline, then keeps watching the account after deployment."></picture></a>
+<a href="https://github.com/akupheaws/aws-enterprise-security-guardrails-and-auto-remediation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/aws-enterprise-security-guardrails-and-auto-remediation-dark.svg"><img src="assets/cards/aws-enterprise-security-guardrails-and-auto-remediation-light.svg" width="415" alt="aws-enterprise-security-guardrails-and-auto-remediation. Protects audit controls across three AWS accounts, spots configuration drift and repairs public S3 access automatically."></picture></a>
+<a href="https://github.com/akupheaws/gcp-cloud-threat-detection-and-incident-response"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/gcp-cloud-threat-detection-and-incident-response-dark.svg"><img src="assets/cards/gcp-cloud-threat-detection-and-incident-response-light.svg" width="415" alt="gcp-cloud-threat-detection-and-incident-response. Turns Google Cloud audit logs into investigation cases when someone grants Owner, creates a key or opens a bucket."></picture></a>
+<a href="https://github.com/akupheaws/Kubernetes-CICD-Pipeline-Using-Jenkins-DevOps-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/kubernetes-cicd-pipeline-using-jenkins-devops-project-dark.svg"><img src="assets/cards/kubernetes-cicd-pipeline-using-jenkins-devops-project-light.svg" width="415" alt="Kubernetes-CICD-Pipeline-Using-Jenkins-DevOps-Project. Jenkins pipeline that tests, scans and builds a Java app, then triggers its Kubernetes deployment."></picture></a>
+<a href="https://github.com/akupheaws/Multi-Region-Disaster-Recovery-on-AWS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/multi-region-disaster-recovery-on-aws-dark.svg"><img src="assets/cards/multi-region-disaster-recovery-on-aws-light.svg" width="415" alt="Multi-Region-Disaster-Recovery-on-AWS. A Black Friday store that fails over from Virginia to Oregon, with game days that measure which orders survive."></picture></a>
+<a href="https://github.com/akupheaws/risk-based-container-vulnerability-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/risk-based-container-vulnerability-management-dark.svg"><img src="assets/cards/risk-based-container-vulnerability-management-light.svg" width="415" alt="risk-based-container-vulnerability-management. Ranks which image to patch first, using Inspector findings, real usage and CISA&#x27;s list of exploited flaws."></picture></a>
+<a href="https://github.com/akupheaws/End-to-End-DevSecOps-on-AWS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/end-to-end-devsecops-on-aws-dark.svg"><img src="assets/cards/end-to-end-devsecops-on-aws-light.svg" width="415" alt="End-to-End-DevSecOps-on-AWS. Scans the code, the Terraform, the image and the running app, then promotes the same image from staging to production."></picture></a>
+<a href="https://github.com/akupheaws/azure-zero-trust-identity-and-entitlement-management"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/azure-zero-trust-identity-and-entitlement-management-dark.svg"><img src="assets/cards/azure-zero-trust-identity-and-entitlement-management-light.svg" width="415" alt="azure-zero-trust-identity-and-entitlement-management. Finds who can reach subscription Owner, shows which assignment explains it, and pilots just-in-time access with Entra PIM."></picture></a>
+<a href="https://github.com/akupheaws/multi-cloud-network-security-policy-as-code"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/multi-cloud-network-security-policy-as-code-dark.svg"><img src="assets/cards/multi-cloud-network-security-policy-as-code-light.svg" width="415" alt="multi-cloud-network-security-policy-as-code. Checks Terraform plans for AWS, Azure and Google Cloud, and blocks admin ports opened outside the approved network."></picture></a>
+<a href="https://github.com/akupheaws/juice-shop-DevSecOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/juice-shop-devsecops-dark.svg"><img src="assets/cards/juice-shop-devsecops-light.svg" width="415" alt="juice-shop-DevSecOps. Scans a deliberately vulnerable app for secrets, unsafe code and old libraries, and tracks every finding."></picture></a>
+<a href="https://github.com/akupheaws/infra-automation-eks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/infra-automation-eks-dark.svg"><img src="assets/cards/infra-automation-eks-light.svg" width="415" alt="infra-automation-eks. Creates or removes a complete EKS cluster from two GitHub workflows that preview by default."></picture></a>
+<a href="https://github.com/akupheaws/azure-multi-region-disaster-recovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/azure-multi-region-disaster-recovery-dark.svg"><img src="assets/cards/azure-multi-region-disaster-recovery-light.svg" width="415" alt="azure-multi-region-disaster-recovery. Separates API recovery, regional failover and database recovery so each one can be tested alone."></picture></a>
+<a href="https://github.com/akupheaws/Complete-CI-CD-for-a-3-Tier-App-on-Azure-AKS-Using-GitHub-Actions-Argo-CD-Terraform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/complete-ci-cd-for-a-3-tier-app-on-azure-aks-using-github-actions-argo-cd-terraform-dark.svg"><img src="assets/cards/complete-ci-cd-for-a-3-tier-app-on-azure-aks-using-github-actions-argo-cd-terraform-light.svg" width="415" alt="Complete-CI-CD-for-a-3-Tier-App-on-Azure-AKS-Using-GitHub-Actions-Argo-CD-Terraform. Builds a React and Spring Boot app, updates its Helm chart and lets Argo CD roll it out to AKS."></picture></a>
+<a href="https://github.com/akupheaws/Building-and-Deploying-an-AI-Powered-Threat-Detection-System-on-AWS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/building-and-deploying-an-ai-powered-threat-detection-system-on-aws-dark.svg"><img src="assets/cards/building-and-deploying-an-ai-powered-threat-detection-system-on-aws-light.svg" width="415" alt="Building-and-Deploying-an-AI-Powered-Threat-Detection-System-on-AWS. Trains an XGBoost model on network traffic and serves live predictions from a SageMaker endpoint."></picture></a>
+<a href="https://github.com/akupheaws/azure-three-tier-devops-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/azure-three-tier-devops-project-dark.svg"><img src="assets/cards/azure-three-tier-devops-project-light.svg" width="415" alt="azure-three-tier-devops-project. A working trip planner built from reusable Terraform modules, with separate pipelines for platform and app."></picture></a>
+<a href="https://github.com/akupheaws/Cloud-Native-Social-App-Deployment-on-AWS-ECS-with-Terraform-and-GitHub-Actions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cloud-native-social-app-deployment-on-aws-ecs-with-terraform-and-github-actions-dark.svg"><img src="assets/cards/cloud-native-social-app-deployment-on-aws-ecs-with-terraform-and-github-actions-light.svg" width="415" alt="Cloud-Native-Social-App-Deployment-on-AWS-ECS-with-Terraform-and-GitHub-Actions. Provisions Amazon ECS, builds the container and ships a social app from one GitHub workflow."></picture></a>
+<a href="https://github.com/akupheaws/OpenID-Connect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openid-connect-dark.svg"><img src="assets/cards/openid-connect-light.svg" width="415" alt="OpenID-Connect. Replaces stored AWS keys with short-lived credentials, then deploys private EC2 instances with Terraform."></picture></a>
+<a href="https://github.com/akupheaws/IAM-Key-Rotation-Storage-and-Deletion-Pipeline-using-GitHub-Actions-and-Terraform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/iam-key-rotation-storage-and-deletion-pipeline-using-github-actions-and-terraform-dark.svg"><img src="assets/cards/iam-key-rotation-storage-and-deletion-pipeline-using-github-actions-and-terraform-light.svg" width="415" alt="IAM-Key-Rotation-Storage-and-Deletion-Pipeline-using-GitHub-Actions-and-Terraform. Rotates IAM keys on a weekly schedule, stores the new ones safely and deletes the old ones."></picture></a>
+<a href="https://github.com/akupheaws/Production-Grade-Complete-CICD-Pipeline-With-Jenkins"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/production-grade-complete-cicd-pipeline-with-jenkins-dark.svg"><img src="assets/cards/production-grade-complete-cicd-pipeline-with-jenkins-light.svg" width="415" alt="Production-Grade-Complete-CICD-Pipeline-With-Jenkins. Tests, quality gate and artifact storage, then dev, staging and an approval before production."></picture></a>
+<a href="https://github.com/akupheaws/Complete-Kubernetes-DevOps-Project-using-GitHub-Actions-and-ArgoCD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/complete-kubernetes-devops-project-using-github-actions-and-argocd-dark.svg"><img src="assets/cards/complete-kubernetes-devops-project-using-github-actions-and-argocd-light.svg" width="415" alt="Complete-Kubernetes-DevOps-Project-using-GitHub-Actions-and-ArgoCD. Tests, lints and packages a Go app, then Git becomes the source of truth for every release."></picture></a>
+</p>
+<!-- PROJECTS:END -->
 
 ## 📝 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- 🚀 [Implementing Zero-Downtime Deployments with Kubernetes](https://akuphecloud.com/blog/zero-downtime-k8s)
-- 🔐 [Security Best Practices for AWS Infrastructure](https://akuphecloud.com/blog/aws-security)
-- 📊 [Building Observability into Your Infrastructure](https://akuphecloud.com/blog/observability)
-- 💰 [Cost Optimization Strategies for Cloud Infrastructure](https://akuphecloud.com/blog/cost-optimization)
-- 🔧 [GitOps: The Future of Infrastructure Management](https://akuphecloud.com/blog/gitops-future)
+- 🚀 [Multi-Region Disaster Recovery on AWS](https://medium.com/@akupheaws/multi-region-disaster-recovery-high-availability-business-continuity-on-aws-2ced88ca52d0)
+- 🔐 [Cloud Security Governance with Policy as Code](https://medium.com/@akupheaws/building-an-enterprise-cloud-security-governance-platform-with-policy-as-code-opa-terraform-aws-446bff75179b)
+- 🔧 [How SecureTask Runs a DevSecOps Pipeline on AWS](https://medium.com/@akupheaws/how-securetask-runs-a-devsecops-pipeline-on-aws-81a112c6668b)
+- 🤖 [Building an AI-Powered Threat Detection System on AWS](https://medium.com/@akupheaws/building-and-deploying-an-ai-powered-threat-detection-system-on-aws-b3bfe35e75c4)
+- 📊 [Monitoring, Alerting and Incident Response on AWS](https://medium.com/@akupheaws/monitoring-alerting-incident-response-on-aws-c652b5858f2b)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🤝 Let's Connect!
@@ -251,7 +292,7 @@ I'm always interested in collaborating on DevOps projects, cloud infrastructure 
   <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-3B82F6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
 </a>
 
-<a href="https://linkedin.com/in/akuphe-dieudonne">
+<a href="https://www.linkedin.com/in/akuphe-aws/">
   <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
