@@ -2,9 +2,11 @@
 """Rebuild the project cards in README.md.
 
 Add, remove or reorder projects in projects.json, then run:  python3 build.py
+Each project needs an architecture picture, 830 x 519 pixels, saved as
+assets/previews/<repo name in lower case>.webp
 Uses only the Python standard library.
 """
-import json, re
+import base64, json, re
 from html import escape
 from pathlib import Path
 
@@ -12,6 +14,7 @@ ROOT = Path(__file__).parent
 CARDS = ROOT / "assets/cards"
 USER = "akupheaws"
 W = 415
+PREVIEW = 260  # height of the architecture picture on top of each card
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 THEME = {
     "light": dict(bg="#ffffff", edge="#d1d9e0", link="#0969da", text="#59636e"),
@@ -45,12 +48,22 @@ def layout(p):
     return name, pill_below, text, 18 + title_rows * 21 + 8 + len(text) * 18 + 34
 
 
+def slug(p):
+    return p["repo"].lower().strip("-")
+
+
 def card(p, h, mode):
     t = THEME[mode]
     name, pill_below, text, _ = layout(p)
-    b = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{h+10}" viewBox="0 0 {W} {h+10}" font-family="{FONT}" role="img">'
+    total = h + PREVIEW
+    img = base64.b64encode((ROOT / f"assets/previews/{slug(p)}.webp").read_bytes()).decode()
+    b = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{total+10}" viewBox="0 0 {W} {total+10}" font-family="{FONT}" role="img">'
          f'<title>{escape(p["repo"])}</title>'
-         f'<rect x=".5" y=".5" width="{W-1}" height="{h-1}" rx="6" fill="{t["bg"]}" stroke="{t["edge"]}"/>'
+         f'<rect x=".5" y=".5" width="{W-1}" height="{total-1}" rx="6" fill="{t["bg"]}" stroke="{t["edge"]}"/>'
+         f'<path d="M1 {PREVIEW}V6.5A5.5 5.5 0 0 1 6.5 1H{W-6.5}A5.5 5.5 0 0 1 {W-1} 6.5V{PREVIEW}Z" fill="#fff"/>'
+         f'<image x="12" y="8" width="391" height="244" href="data:image/webp;base64,{img}"/>'
+         f'<path d="M1 {PREVIEW}H{W-1}" stroke="{t["edge"]}"/>'
+         f'<g transform="translate(0 {PREVIEW})">'
          f'<path transform="translate(16 17)" d="{ICON}" fill="{t["text"]}"/>']
     for i, s in enumerate(name):
         b.append(f'<text x="{16 if i else 40}" y="{30+i*21}" font-size="14" font-weight="600" fill="{t["link"]}">{escape(s)}')
@@ -64,7 +77,7 @@ def card(p, h, mode):
     for i, s in enumerate(text):
         b.append(f'<text x="16" y="{top+i*18}" font-size="12.5" fill="{t["text"]}">{escape(s)}</text>')
     b.append(f'<circle cx="22" cy="{h-20}" r="6" fill="{LANG[p["language"]]}"/>'
-             f'<text x="32" y="{h-16}" font-size="12" fill="{t["text"]}">{p["language"]}</text></svg>')
+             f'<text x="32" y="{h-16}" font-size="12" fill="{t["text"]}">{p["language"]}</text></g></svg>')
     return "".join(b)
 
 
@@ -78,10 +91,10 @@ def main():
         pair = projects[i:i + 2]
         h = max(layout(p)[3] for p in pair)  # both cards in a row share a height
         for p in pair:
-            base = f'assets/cards/{p["repo"].lower().strip("-")}'
+            base = f"assets/cards/{slug(p)}"
             for mode in THEME:
                 (ROOT / f"{base}-{mode}.svg").write_text(card(p, h, mode))
-            alt = escape(f'{p["repo"]}. {p["text"]}')
+            alt = escape(f'{p["repo"]}. {p["text"]} Includes an architecture diagram.')
             out.append(f'<a href="https://github.com/{USER}/{p["repo"]}"><picture>'
                        f'<source media="(prefers-color-scheme: dark)" srcset="{base}-dark.svg">'
                        f'<img src="{base}-light.svg" width="{W}" alt="{alt}"></picture></a>')
