@@ -230,33 +230,6 @@ Documentation      ████░░░░░░░░░░░░░░░░ 
 Code Review        ██████░░░░░░░░░░░░░░   30%
 ```
 
-## 🎯 Current Focus
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🌱 Learning
-- **Platform Engineering** with Backstage
-- **FinOps** practices and cost optimization
-- **Zero Trust Security** architecture
-- **Rust** for system programming
-- **WebAssembly** for edge computing
-
-</td>
-<td valign="top" width="50%">
-
-### 🔨 Working On
-- Multi-cloud infrastructure automation
-- GitOps implementation with ArgoCD
-- Service mesh adoption strategies
-- Chaos engineering practices
-- ML/AI infrastructure pipelines
-
-</td>
-</tr>
-</table>
-
 <!-- PROJECTS:START -->
 ## 📌 Featured Projects
 
@@ -283,16 +256,6 @@ Code Review        ██████░░░░░░░░░░░░░░ 
 <a href="https://github.com/akupheaws/Complete-Kubernetes-DevOps-Project-using-GitHub-Actions-and-ArgoCD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/complete-kubernetes-devops-project-using-github-actions-and-argocd-756e1b4f-dark.svg"><img src="assets/cards/complete-kubernetes-devops-project-using-github-actions-and-argocd-756e1b4f-light.svg" width="415" alt="Complete-Kubernetes-DevOps-Project-using-GitHub-Actions-and-ArgoCD. Tests, lints and packages a Go app, then Git becomes the source of truth for every release. Includes an architecture diagram."></picture></a>
 </p>
 <!-- PROJECTS:END -->
-
-## 📝 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- 🚀 [Multi-Region Disaster Recovery on AWS](https://medium.com/@akupheaws/multi-region-disaster-recovery-high-availability-business-continuity-on-aws-2ced88ca52d0)
-- 🔐 [Cloud Security Governance with Policy as Code](https://medium.com/@akupheaws/building-an-enterprise-cloud-security-governance-platform-with-policy-as-code-opa-terraform-aws-446bff75179b)
-- 🔧 [How SecureTask Runs a DevSecOps Pipeline on AWS](https://medium.com/@akupheaws/how-securetask-runs-a-devsecops-pipeline-on-aws-81a112c6668b)
-- 🤖 [Building an AI-Powered Threat Detection System on AWS](https://medium.com/@akupheaws/building-and-deploying-an-ai-powered-threat-detection-system-on-aws-b3bfe35e75c4)
-- 📊 [Monitoring, Alerting and Incident Response on AWS](https://medium.com/@akupheaws/monitoring-alerting-incident-response-on-aws-c652b5858f2b)
-<!-- BLOG-POST-LIST:END -->
 
 ## 🤝 Let's Connect!
 
