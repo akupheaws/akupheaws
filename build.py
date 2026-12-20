@@ -6,7 +6,7 @@ Each project needs an architecture picture, 830 x 519 pixels, saved as
 assets/previews/<repo name in lower case>.webp
 Uses only the Python standard library.
 """
-import base64, json, re
+import base64, hashlib, json, re
 from html import escape
 from pathlib import Path
 
@@ -91,9 +91,12 @@ def main():
         pair = projects[i:i + 2]
         h = max(layout(p)[3] for p in pair)  # both cards in a row share a height
         for p in pair:
-            base = f"assets/cards/{slug(p)}"
+            svg = {mode: card(p, h, mode) for mode in THEME}
+            # A changed card gets a new file name, so browsers never show an old copy.
+            mark = hashlib.sha256("".join(svg.values()).encode()).hexdigest()[:8]
+            base = f"assets/cards/{slug(p)}-{mark}"
             for mode in THEME:
-                (ROOT / f"{base}-{mode}.svg").write_text(card(p, h, mode))
+                (ROOT / f"{base}-{mode}.svg").write_text(svg[mode])
             alt = escape(f'{p["repo"]}. {p["text"]} Includes an architecture diagram.')
             out.append(f'<a href="https://github.com/{USER}/{p["repo"]}"><picture>'
                        f'<source media="(prefers-color-scheme: dark)" srcset="{base}-dark.svg">'
