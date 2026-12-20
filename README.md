@@ -46,17 +46,15 @@
 
 <img align="right" alt="Animation of an engineer working at two monitors" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="360" />
 
-I’m a **Cloud Security, DevOps, DevSecOps, and Site Reliability Engineer** with **10 years of experience in technology**, including over 8 years in cloud engineering and DevOps. I specialize in designing, securing, automating, and operating scalable, resilient enterprise infrastructure across **Amazon Web Services, Microsoft Azure, and Google Cloud**.
+I’m a Cloud Security, DevOps, DevSecOps, and Site Reliability Engineer with 10 years of experience in technology, including over 8 years in cloud engineering and DevOps. I specialize in designing, securing, automating, and operating scalable, resilient enterprise infrastructure across Amazon Web Services, Microsoft Azure, and Google Cloud.
 
-Throughout my career, I’ve led engineering initiatives at organizations such as **Sentara Health, Morgan Stanley, and Deloitte**, helping teams modernize cloud infrastructure, strengthen security, accelerate software delivery, reduce operational risk, and improve system reliability.
+Throughout my career, I’ve led engineering initiatives at organizations such as Sentara Health, Morgan Stanley, and Deloitte, helping teams modernize cloud infrastructure, strengthen security, accelerate software delivery, reduce operational risk, and improve system reliability.
 
-What sets me apart is my ability to understand **the entire technology lifecycle** — from architecture and infrastructure provisioning to security, deployment, observability, and disaster recovery. I approach security as a foundational engineering principle, automation as a standard, and reliability as a responsibility.
+What sets me apart is my ability to understand the entire technology lifecycle — from architecture and infrastructure provisioning to security, deployment, observability, and disaster recovery. I approach security as a foundational engineering principle, automation as a standard, and reliability as a responsibility.
 
-I thrive on solving complex technical challenges, taking ownership of critical systems, and translating business requirements into practical, secure, and sustainable engineering solutions. I believe great engineering is not just about building systems that work, but building systems that **scale, withstand failure, and continuously improve**.
+I thrive on solving complex technical challenges, taking ownership of critical systems, and translating business requirements into practical, secure, and sustainable engineering solutions. I believe great engineering is not just about building systems that work, but building systems that scale, withstand failure, and continuously improve.
 
-<br clear="right"/>
-
-> My philosophy is simple: **secure by design, automate by default, engineer for resilience, and deliver with purpose.**
+My philosophy is simple: secure by design, automate by default, engineer for resilience, and deliver with purpose.
 
 ## 💼 Core Competencies
 
