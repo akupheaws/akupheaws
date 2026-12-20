@@ -50,29 +50,13 @@ I’m a **Cloud Security, DevOps, DevSecOps, and Site Reliability Engineer** wit
 
 Throughout my career, I’ve led engineering initiatives at organizations such as **Sentara Health, Morgan Stanley, and Deloitte**, helping teams modernize cloud infrastructure, strengthen security, accelerate software delivery, reduce operational risk, and improve system reliability.
 
-<br clear="right"/>
-
-### 🧭 From architecture to recovery
-
 What sets me apart is my ability to understand **the entire technology lifecycle** — from architecture and infrastructure provisioning to security, deployment, observability, and disaster recovery. I approach security as a foundational engineering principle, automation as a standard, and reliability as a responsibility.
-
-### 💡 How I work
 
 I thrive on solving complex technical challenges, taking ownership of critical systems, and translating business requirements into practical, secure, and sustainable engineering solutions. I believe great engineering is not just about building systems that work, but building systems that **scale, withstand failure, and continuously improve**.
 
-### ✨ My philosophy is simple
+<br clear="right"/>
 
-<table align="center">
-<tr>
-<td align="center" width="410">🔐 <b>Secure</b> by design</td>
-<td align="center" width="410">⚙️ <b>Automate</b> by default</td>
-</tr>
-<tr></tr>
-<tr>
-<td align="center" width="410">🛡️ <b>Engineer</b> for resilience</td>
-<td align="center" width="410">🎯 <b>Deliver</b> with purpose</td>
-</tr>
-</table>
+> My philosophy is simple: **secure by design, automate by default, engineer for resilience, and deliver with purpose.**
 
 ## 💼 Core Competencies
 
